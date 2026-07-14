@@ -1,0 +1,13 @@
+# E-Parivahan ODC Vehicle Check — Python dependencies
+#
+# Setup:
+#   pip install -r requirements.txt
+#   playwright install chromium   # downloads the browser Playwright drives
+#
+# Note: tkinter ships with the standard CPython installer on Windows, so it is
+# not listed here (it is not pip-installable).
+
+streamlit>=1.33
+pandas>=2.0
+playwright>=1.40
+openpyxl>=3.1          # Excel (.xlsx) read/write for pandas
